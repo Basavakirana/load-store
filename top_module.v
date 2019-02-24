@@ -62,17 +62,17 @@ MAR_register 		MAR_register_instance	 		(
 								);
 
 
+memory_top         mem_top_instance                    (
+        
+                                 .data_in(mdr_out) ,
+                                 .MAR(mar_out) ,
+                                 .BC(BC) ,
+                                 .CT(CT) ,
+                                 .opcode(OPCODE) ,
+                                 .MEM_OUT(MEM_OUT)
 
-align_memory		align_memory_instance 			(
+                            );
 
-								.ls_in(mdr_out)			,
-								.MAR(mar_out) 			,
-								.BC(BC)				,
-								.OPCODE(OPCODE)			,
-								.CT(CT)				,
-								.MEM_OUT(MEM_OUT)
-
-								);
 
 
 
@@ -154,7 +154,7 @@ reg ld_mdr ;
 wire [31:0] data_in_for_register_file ;
 
 
-top_module 	toP_module_tb			(
+top_module 	top_module_tb			(
 
 						.data_from_rs1(data_from_rs1) ,
 						.data_from_rs2(data_from_rs2) ,

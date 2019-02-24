@@ -1,0 +1,27 @@
+//
+// File created by:  irun
+// Do not modify this file
+//
+/home/vv2trainee25/Desktop/basavakiran/loadstore/load-store/top_module.v
+/home/vv2trainee25/Desktop/basavakiran/loadstore/load-store/adder.v
+/home/vv2trainee25/Desktop/basavakiran/loadstore/load-store/gated_buffer.v
+/home/vv2trainee25/Desktop/basavakiran/loadstore/load-store/load_immediate_logic.v
+/home/vv2trainee25/Desktop/basavakiran/loadstore/load-store/mar_logic.v
+/home/vv2trainee25/Desktop/basavakiran/loadstore/load-store/MAR_register.v
+/home/vv2trainee25/Desktop/basavakiran/loadstore/load-store/MDR_register.v
+/home/vv2trainee25/Desktop/basavakiran/loadstore/load-store/mdr_to_reg.v
+/home/vv2trainee25/Desktop/basavakiran/loadstore/load-store/memory_top.v
+/home/vv2trainee25/Desktop/basavakiran/loadstore/load-store/memory_controller_B0.v
+/home/vv2trainee25/Desktop/basavakiran/loadstore/load-store/memory_controller_B1.v
+/home/vv2trainee25/Desktop/basavakiran/loadstore/load-store/memory_controller_B2.v
+/home/vv2trainee25/Desktop/basavakiran/loadstore/load-store/memory_controller_B3.v
+/home/vv2trainee25/Desktop/basavakiran/loadstore/load-store/mux_21_16.v
+/home/vv2trainee25/Desktop/basavakiran/loadstore/load-store/mux_21_32.v
+/home/vv2trainee25/Desktop/basavakiran/loadstore/load-store/mux_21_8.v
+/home/vv2trainee25/Desktop/basavakiran/loadstore/load-store/mux_41_8.v
+/home/vv2trainee25/Desktop/basavakiran/loadstore/load-store/sign_extention_14_32.v
+/home/vv2trainee25/Desktop/basavakiran/loadstore/load-store/sign_extention_16_32.v
+/home/vv2trainee25/Desktop/basavakiran/loadstore/load-store/sign_extention_8_32.v
+/home/vv2trainee25/Desktop/basavakiran/loadstore/load-store/zero_extention_14_32.v
+/home/vv2trainee25/Desktop/basavakiran/loadstore/load-store/zero_extention_16_32.v
+/home/vv2trainee25/Desktop/basavakiran/loadstore/load-store/zero_extention_8_32.v

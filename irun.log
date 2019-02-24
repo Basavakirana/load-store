@@ -1,0 +1,170 @@
+irun(64): 15.20-s051: (c) Copyright 1995-2018 Cadence Design Systems, Inc.
+TOOL:	irun(64)	15.20-s051: Started on Feb 25, 2019 at 03:40:03 IST
+irun
+	-access +rwc
+	-f compile.f
+		top_module.v
+		adder.v
+		gated_buffer.v
+		load_immediate_logic.v
+		mar_logic.v
+		MAR_register.v
+		MDR_register.v
+		mdr_to_reg.v
+		memory_top.v
+		memory_controller_B0.v
+		memory_controller_B1.v
+		memory_controller_B2.v
+		memory_controller_B3.v
+		mux_21_16.v
+		mux_21_32.v
+		mux_21_8.v
+		mux_41_8.v
+		sign_extention_14_32.v
+		sign_extention_16_32.v
+		sign_extention_8_32.v
+		zero_extention_14_32.v
+		zero_extention_16_32.v
+		zero_extention_8_32.v
+file: top_module.v
+	module worklib.top_module:v
+		errors: 0, warnings: 0
+	module worklib.top_module_tb:v
+		errors: 0, warnings: 0
+file: adder.v
+	module worklib.adder:v
+		errors: 0, warnings: 0
+file: gated_buffer.v
+	module worklib.gated_buffer:v
+		errors: 0, warnings: 0
+file: load_immediate_logic.v
+	module worklib.load_immediate_logic:v
+		errors: 0, warnings: 0
+file: mar_logic.v
+	module worklib.mar_logic:v
+		errors: 0, warnings: 0
+file: MAR_register.v
+	module worklib.MAR_register:v
+		errors: 0, warnings: 0
+file: MDR_register.v
+	module worklib.MDR_register:v
+		errors: 0, warnings: 0
+file: mdr_to_reg.v
+	module worklib.mdr_to_reg:v
+		errors: 0, warnings: 0
+file: memory_top.v
+	module worklib.memory_top:v
+		errors: 0, warnings: 0
+file: memory_controller_B0.v
+	module worklib.memory_controller_B0:v
+		errors: 0, warnings: 0
+file: memory_controller_B1.v
+	module worklib.memory_controller_B1:v
+		errors: 0, warnings: 0
+file: memory_controller_B2.v
+	module worklib.memory_controller_B2:v
+		errors: 0, warnings: 0
+file: memory_controller_B3.v
+	module worklib.memory_controller_B3:v
+		errors: 0, warnings: 0
+file: mux_21_16.v
+	module worklib.mux_21_16:v
+		errors: 0, warnings: 0
+file: mux_21_32.v
+	module worklib.mux_21_32:v
+		errors: 0, warnings: 0
+file: mux_21_8.v
+	module worklib.mux_21_8:v
+		errors: 0, warnings: 0
+file: mux_41_8.v
+	module worklib.mux_41_8:v
+		errors: 0, warnings: 0
+file: sign_extention_14_32.v
+	module worklib.sign_extention_14_32:v
+		errors: 0, warnings: 0
+file: sign_extention_16_32.v
+	module worklib.sign_extention_16_32:v
+		errors: 0, warnings: 0
+file: sign_extention_8_32.v
+	module worklib.sign_extention_8_32:v
+		errors: 0, warnings: 0
+file: zero_extention_14_32.v
+	module worklib.zero_extention_14_32:v
+		errors: 0, warnings: 0
+file: zero_extention_16_32.v
+	module worklib.zero_extention_16_32:v
+		errors: 0, warnings: 0
+file: zero_extention_8_32.v
+	module worklib.zero_extention_8_32:v
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		top_module_tb
+		mux_21_8
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.MAR_register:v <0x3bc642a4>
+			streams:   1, words:   275
+		worklib.MDR_register:v <0x7c0fc84c>
+			streams:   1, words:   199
+		worklib.adder:v <0x16ebc4db>
+			streams:   1, words:   144
+		worklib.gated_buffer:v <0x22564461>
+			streams:   1, words:   226
+		worklib.mdr_to_reg:v <0x2f7d7893>
+			streams:   6, words:   787
+		worklib.memory_controller_B0:v <0x3777de4a>
+			streams:   6, words:  5724
+		worklib.memory_controller_B1:v <0x18fdd92f>
+			streams:   6, words:  5694
+		worklib.memory_controller_B2:v <0x59856012>
+			streams:   6, words:  5731
+		worklib.memory_controller_B3:v <0x760f6777>
+			streams:   6, words:  5697
+		worklib.memory_top:v <0x41b696d0>
+			streams:   1, words:   228
+		worklib.mux_21_16:v <0x2f6dd99b>
+			streams:   1, words:   208
+		worklib.mux_21_32:v <0x4af67e71>
+			streams:   1, words:   194
+		worklib.mux_21_8:v <0x79ca62af>
+			streams:   1, words:   208
+		worklib.mux_41_8:v <0x0c807dac>
+			streams:   1, words:   424
+		worklib.sign_extention_14_32:v <0x1fb28e6b>
+			streams:   1, words:   167
+		worklib.sign_extention_16_32:v <0x521b598e>
+			streams:   1, words:   167
+		worklib.sign_extention_8_32:v <0x0aded20a>
+			streams:   1, words:   167
+		worklib.top_module_tb:v <0x5d0cdd94>
+			streams:  21, words: 128052
+		worklib.zero_extention_14_32:v <0x2dab7f7e>
+			streams:   1, words:   124
+		worklib.zero_extention_16_32:v <0x5921c056>
+			streams:   1, words:   124
+		worklib.zero_extention_8_32:v <0x37272d6c>
+			streams:   1, words:   124
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		               Instances  Unique
+		Modules:              36      24
+		Resolved nets:         0       1
+		Registers:           105     105
+		Scalar wires:         14       -
+		Expanded wires:       32       1
+		Vectored wires:       49       -
+		Always blocks:        86      86
+		Initial blocks:        2       2
+		Cont. assignments:    25      13
+		Pseudo assignments:   25      25
+	Writing initial simulation snapshot: worklib.top_module_tb:v
+Loading snapshot worklib.top_module_tb:v .................... Done
+ncsim> source /tools/cadence/INCISIVE152/tools/inca/files/ncsimrc
+ncsim> run
+Simulation complete via $finish(1) at time 235 NS + 0
+./top_module.v:1165 $finish ;
+ncsim> exit
+TOOL:	irun(64)	15.20-s051: Exiting on Feb 25, 2019 at 03:40:04 IST  (total: 00:00:01)
